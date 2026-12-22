@@ -24,7 +24,7 @@
   {"name": "Banten TV", "category": "News", "url": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8"},
   {"name": "DAAI TV", "category": "Islam", "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8"}, 
   {"name": "Sangaji TV", "category": "Islam", "url": "https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8"},
-  {"name": "Sin Po TV", "category": "Entertainment", "url": "https://cdnbal1.indihometv.com/atm/DASH/sinpotv/sinpotv-avc1_2500000=7-3277707030000000.mpd"},
+  {"name": "Sin Po TV", "category": "Entertainment", "url": "https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/19046/res=1080p/file/stream.mpd?hdntl=exp=1797967262~acl=%2fstream%2f19046%2fres%3d1080p%2ffile%2fstream.mpd!%2fstream%2f19046%2ffile%2f*%2faac%2f*!%2fstream%2f19046%2ffile%2f*%2f*-1080p%2f*!%2fstream%2f19046%2ffile%2f*%2f*-720p%2f*!%2fstream%2f19046%2ffile%2f*%2f*-480p%2f*!%2fstream%2f19046%2ffile%2f*%2f*-360p%2f*~id=allUsers~data=hdntl~hmac=f6e47ddb0099e9ccd2ea9a69d577b59ea308a44fc433e8f2159a964f96ee0b7a"},
   {"name": "Banyumas TV", "category": "Entertainment", "url": "https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8"},
   {"name": "Astha TV", "category": "Entertainment", "url": "https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8"},
   {"name": "BRTV", "category": "Entertainment", "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8"},
